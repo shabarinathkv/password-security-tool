@@ -21,8 +21,7 @@ This project demonstrates fundamental cybersecurity concepts such as password hy
 
 - Python 3  
 - re (Regular Expressions)  
-- hashlib  
-- getpass  
+- hashlib    
 
 ---
 
@@ -30,9 +29,10 @@ This project demonstrates fundamental cybersecurity concepts such as password hy
 
 1. Install Python 3  
 2. Clone this repository
-Type 👇 
-> git clone https://github.com/Shabarinathkv/password-strength-checker.git
-> cd password-strength-checker
+---
+Type 👇
+- git clone https://github.com/Shabarinathkv/password-strength-checker.git
+- cd password-strength-checker
 
 
 ---
@@ -55,6 +55,7 @@ Hashed Password (SHA-256):
 
 Hash saved to passwords.txt
 
+---
 Contributions, issues, and feature requests are welcome. Feel free to fork and improve the project.
 
 ⭐ If you find this project useful, please star the repository!
